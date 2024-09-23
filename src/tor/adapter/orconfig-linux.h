@@ -164,11 +164,11 @@
 #define HAVE_EVP_PBE_SCRYPT 1
 
 /* Define to 1 if you have the `evutil_secure_rng_add_bytes' function. */
-#define HAVE_EVUTIL_SECURE_RNG_ADD_BYTES 1
+/* #undef HAVE_EVUTIL_SECURE_RNG_ADD_BYTES 1 */
 
 /* Define to 1 if you have the `evutil_secure_rng_set_urandom_device_file'
    function. */
-#define HAVE_EVUTIL_SECURE_RNG_SET_URANDOM_DEVICE_FILE 1
+/* #undef HAVE_EVUTIL_SECURE_RNG_SET_URANDOM_DEVICE_FILE */
 
 /* Define to 1 if you have the <execinfo.h> header file. */
 #define HAVE_EXECINFO_H 1
